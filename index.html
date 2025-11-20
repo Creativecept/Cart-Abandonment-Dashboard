@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Abandonment Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <div class="header">
+        <div class="header-icon">🛒</div>
+        <div class="header-content">
+          <h1>Cart Abandonment Dashboard</h1>
+          <p>Monitor and recover abandoned shopping carts</p>
+        </div>
+      </div>
+
+      <!-- Key Metrics -->
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-header">
+            <div class="metric-info">
+              <h3>Total Abandoned</h3>
+              <div class="metric-value">8</div>
+              <div class="metric-subtext">Abandonment Rate: 68.5%</div>
+            </div>
+            <div class="metric-icon red">🛒</div>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-header">
+            <div class="metric-info">
+              <h3>Potential Revenue</h3>
+              <div class="metric-value">$1,200.78</div>
+              <div class="metric-subtext">Avg cart: $162.60</div>
+            </div>
+            <div class="metric-icon amber">💰</div>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-header">
+            <div class="metric-info">
+              <h3>Recovery Rate</h3>
+              <div class="metric-value">12.5%</div>
+              <div class="metric-subtext green">+$129.99 recovered</div>
+            </div>
+            <div class="metric-icon green">📈</div>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-header">
+            <div class="metric-info">
+              <h3>Recovery Emails</h3>
+              <div class="metric-value">12</div>
+              <div class="metric-subtext">3 opened</div>
+            </div>
+            <div class="metric-icon blue">✉️</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Device & Email Stats -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>Abandonment by Device</h3>
+
+          <div class="stat-item">
+            <div class="stat-label">
+              <div class="stat-name">
+                <span>📱</span>
+                <span>Mobile</span>
+              </div>
+              <div class="stat-value">3 (38%)</div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-fill purple" style="width: 38%"></div>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-label">
+              <div class="stat-name">
+                <span>💻</span>
+                <span>Desktop</span>
+              </div>
+              <div class="stat-value">4 (50%)</div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-fill indigo" style="width: 50%"></div>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-label">
+              <div class="stat-name">
+                <span>📲</span>
+                <span>Tablet</span>
+              </div>
+              <div class="stat-value">1 (12%)</div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-fill blue" style="width: 12%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <h3>Email Campaign Status</h3>
+
+          <div class="stat-item">
+            <div class="stat-label">
+              <div class="stat-name">Pending</div>
+              <div class="stat-value">2 (25%)</div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-fill gray" style="width: 25%"></div>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-label">
+              <div class="stat-name">Sent</div>
+              <div class="stat-value">2 (25%)</div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-fill blue" style="width: 25%"></div>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-label">
+              <div class="stat-name">Opened</div>
+              <div class="stat-value">2 (25%)</div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-fill purple" style="width: 25%"></div>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-label">
+              <div class="stat-name">Clicked</div>
+              <div class="stat-value">1 (12%)</div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-fill green" style="width: 12%"></div>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-label">
+              <div class="stat-name">Bounced</div>
+              <div class="stat-value">1 (12%)</div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-fill red" style="width: 12%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Abandoned Carts Table -->
+      <div class="table-container">
+        <div class="table-header">
+          <h3>Abandoned Carts</h3>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Products</th>
+                <th>Cart Value</th>
+                <th>Time</th>
+                <th>Device</th>
+                <th>Email Status</th>
+                <th>Emails Sent</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="customer-info">
+                    <div class="customer-name">Sarah Johnson</div>
+                    <div class="customer-email">sarah.j@email.com</div>
+                  </div>
+                </td>
+                <td>
+                  <div class="products-list">
+                    <div class="product-tag">🎧 Wireless Headphones</div>
+                    <div class="product-tag">📱 Phone Case ×2</div>
+                  </div>
+                </td>
+                <td><div class="cart-value">$139.97</div></td>
+                <td><div class="time-badge">⏰ 2h ago</div></td>
+                <td><div class="device-badge">📱 mobile</div></td>
+                <td><div class="status-badge sent">✉️ Sent</div></td>
+                <td>1</td>
+                <td><div class="status-badge active">⚠️ Active</div></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-info">
+                    <div class="customer-name">Michael Chen</div>
+                    <div class="customer-email">mchen@email.com</div>
+                  </div>
+                </td>
+                <td>
+                  <div class="products-list">
+                    <div class="product-tag">⌚ Smart Watch</div>
+                    <div class="product-tag">⚡ Watch Band</div>
+                  </div>
+                </td>
+                <td><div class="cart-value">$339.98</div></td>
+                <td><div class="time-badge">⏰ 1d ago</div></td>
+                <td><div class="device-badge">💻 desktop</div></td>
+                <td><div class="status-badge opened">📖 Opened</div></td>
+                <td>2</td>
+                <td><div class="status-badge active">⚠️ Active</div></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-info">
+                    <div class="customer-name">Emma Williams</div>
+                    <div class="customer-email">emma.w@email.com</div>
+                  </div>
+                </td>
+                <td>
+                  <div class="products-list">
+                    <div class="product-tag">💻 Laptop Stand</div>
+                    <div class="product-tag">🖱️ Wireless Mouse</div>
+                    <div class="product-tag">⌨️ Keyboard</div>
+                  </div>
+                </td>
+                <td><div class="cart-value">$164.97</div></td>
+                <td><div class="time-badge">⏰ 6h ago</div></td>
+                <td><div class="device-badge">💻 desktop</div></td>
+                <td><div class="status-badge pending">⏳ Pending</div></td>
+                <td>0</td>
+                <td><div class="status-badge active">⚠️ Active</div></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-info">
+                    <div class="customer-name">James Rodriguez</div>
+                    <div class="customer-email">james.r@email.com</div>
+                  </div>
+                </td>
+                <td>
+                  <div class="products-list">
+                    <div class="product-tag">🔊 Bluetooth Speaker</div>
+                  </div>
+                </td>
+                <td><div class="cart-value">$129.99</div></td>
+                <td><div class="time-badge">⏰ 2d ago</div></td>
+                <td><div class="device-badge">📲 tablet</div></td>
+                <td><div class="status-badge clicked">✅ Clicked</div></td>
+                <td>3</td>
+                <td><div class="status-badge recovered">✓ Recovered</div></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-info">
+                    <div class="customer-name">Olivia Martinez</div>
+                    <div class="customer-email">olivia.m@email.com</div>
+                  </div>
+                </td>
+                <td>
+                  <div class="products-list">
+                    <div class="product-tag">🏃 Fitness Tracker</div>
+                    <div class="product-tag">🧘 Yoga Mat</div>
+                  </div>
+                </td>
+                <td><div class="cart-value">$179.98</div></td>
+                <td><div class="time-badge">⏰ 12h ago</div></td>
+                <td><div class="device-badge">📱 mobile</div></td>
+                <td><div class="status-badge bounced">❌ Bounced</div></td>
+                <td>1</td>
+                <td><div class="status-badge active">⚠️ Active</div></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-info">
+                    <div class="customer-name">David Kim</div>
+                    <div class="customer-email">david.k@email.com</div>
+                  </div>
+                </td>
+                <td>
+                  <div class="products-list">
+                    <div class="product-tag">🖱️ Gaming Mouse</div>
+                    <div class="product-tag">🎮 Mouse Pad</div>
+                    <div class="product-tag">🔌 USB Cable ×2</div>
+                  </div>
+                </td>
+                <td><div class="cart-value">$115.96</div></td>
+                <td><div class="time-badge">⏰ 1d ago</div></td>
+                <td><div class="device-badge">💻 desktop</div></td>
+                <td><div class="status-badge sent">✉️ Sent</div></td>
+                <td>2</td>
+                <td><div class="status-badge active">⚠️ Active</div></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-info">
+                    <div class="customer-name">Sophia Anderson</div>
+                    <div class="customer-email">sophia.a@email.com</div>
+                  </div>
+                </td>
+                <td>
+                  <div class="products-list">
+                    <div class="product-tag">💡 Smart Light Bulbs ×3</div>
+                  </div>
+                </td>
+                <td><div class="cart-value">$134.97</div></td>
+                <td><div class="time-badge">⏰ 4h ago</div></td>
+                <td><div class="device-badge">📱 mobile</div></td>
+                <td><div class="status-badge pending">⏳ Pending</div></td>
+                <td>0</td>
+                <td><div class="status-badge active">⚠️ Active</div></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-info">
+                    <div class="customer-name">Alex Thompson</div>
+                    <div class="customer-email">alex.t@email.com</div>
+                  </div>
+                </td>
+                <td>
+                  <div class="products-list">
+                    <div class="product-tag">🔋 Portable Charger ×2</div>
+                    <div class="product-tag">🔌 USB-C Cable ×3</div>
+                  </div>
+                </td>
+                <td><div class="cart-value">$124.95</div></td>
+                <td><div class="time-badge">⏰ 3d ago</div></td>
+                <td><div class="device-badge">📲 tablet</div></td>
+                <td><div class="status-badge opened">📖 Opened</div></td>
+                <td>3</td>
+                <td><div class="status-badge active">⚠️ Active</div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Insights Footer -->
+      <div class="insight-card">
+        <div class="insight-content">
+          <div class="insight-icon">📈</div>
+          <div class="insight-text">
+            <h3>Recovery Insights</h3>
+            <p>
+              Your current recovery rate of 12.5% is above the industry average
+              of 2.3-5.4%. Mobile abandonment rate is highest at 38%. Consider
+              optimizing mobile checkout and sending follow-up emails within 1-3
+              hours for best results.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
